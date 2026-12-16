@@ -17,7 +17,7 @@ Author: BionicCode
 <br>
 <!-- doc-metadata-presentation:end -->
 
-# DialogDOck
+# DialogDock
 
 The local-first AI workspace.
 
