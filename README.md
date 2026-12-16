@@ -17,8 +17,10 @@ Author: BionicCode
 <br>
 <!-- doc-metadata-presentation:end -->
 
-# template-visual-studio-repository
+# DialogDOck
 
-This template distributes portable engineering instructions for repository agents.
-Read the [agent instruction architecture](docs/agent-instruction-architecture.md)
-for the canonical files, routing rules, ownership boundaries, and rollout contract.
+The local-first AI workspace.
+
+> **One workspace. Many models. Your context.**
+
+A custom ChatGPT desktop client  that focuses on productivity, privacy and cost control - just everything that major AI providers refuse to implement.
